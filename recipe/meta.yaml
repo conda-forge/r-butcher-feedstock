@@ -3,7 +3,7 @@
 
 package:
   name: r-butcher
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a5ca4ba850993831fb66879babf0fc32b82fa513fdf327e6ef76ef06f4df037c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
